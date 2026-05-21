@@ -1,0 +1,7 @@
+version: "3"
+
+tasks:
+  dev:
+    desc: start all apps in dev the mode
+    cmds:
+      - bun run --watch packages/cli/src/index.tsx
